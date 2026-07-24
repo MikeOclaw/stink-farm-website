@@ -5,14 +5,19 @@ import { useState } from 'react';
 
 const GALLERY_IMAGES = [
   {
-    src: '/images/box/Stink Farm - 2.0 Box Top.png',
-    alt: 'Stink Farm box — top view',
-    thumb: '/images/box/Stink Farm - 2.0 Box Top.png',
+    src: '/images/box/farm-table-cards-deck-box-rules.png',
+    alt: 'Stink Farm — cards, deck box, and rules booklet on a farm table',
+    thumb: '/images/box/farm-table-cards-deck-box-rules.png',
   },
   {
-    src: '/images/box/Stink Farm - 2.0 Box Bottom.png',
-    alt: 'Stink Farm box — back',
-    thumb: '/images/box/Stink Farm - 2.0 Box Bottom.png',
+    src: '/images/box/box-front-standing-farm-table.png',
+    alt: 'Stink Farm box front, standing on a farm table',
+    thumb: '/images/box/box-front-standing-farm-table.png',
+  },
+  {
+    src: '/images/box/box-back-standing-farm-table.png',
+    alt: 'Stink Farm box back, standing on a farm table',
+    thumb: '/images/box/box-back-standing-farm-table.png',
   },
   {
     src: '/images/photos/4 players cards face up - top view b.png',

@@ -62,7 +62,7 @@ export default function HomePage() {
                 </p>
                 <div className="relative w-64 md:w-80 rounded-2xl overflow-hidden shadow-2xl border-4 border-white">
                   <Image
-                    src="/images/box/Stink Farm - 2.0 Box Top.png"
+                    src="/images/box/box-top-art.png"
                     alt="Stink Farm card game box — the hilarious bluffing game for the whole family"
                     width={600}
                     height={600}
