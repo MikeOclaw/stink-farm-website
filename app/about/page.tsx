@@ -7,6 +7,24 @@ export const metadata: Metadata = {
   title: 'Our Story — Stink Farm',
   description:
     'Learn how Stink Farm was born. A dad, four boys, and a kitchen table obsession turned into a card game the whole family will love.',
+  alternates: {
+    canonical: '/about',
+  },
+  openGraph: {
+    title: 'Our Story — Stink Farm',
+    description:
+      'Learn how Stink Farm was born. A dad, four boys, and a kitchen table obsession turned into a card game the whole family will love.',
+    url: 'https://www.stinkfarmgame.com/about',
+    type: 'article',
+    images: [
+      {
+        url: '/images/box/Stink Farm - 2.0 Box Top.png',
+        width: 1200,
+        height: 1200,
+        alt: 'Stink Farm card game box',
+      },
+    ],
+  },
 };
 
 export default function AboutPage() {

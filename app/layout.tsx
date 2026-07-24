@@ -19,23 +19,36 @@ const nunito = Nunito({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL('https://www.stinkfarmgame.com'),
   title: 'Stink Farm — Outbluff the Farmyard!',
   description:
     'The hilarious bluffing card game for the whole family. Play animal cards face-down and dare others to call your bluff. Ages 7+ | 2–8 Players | 20–40 min. Pre-order for $19.99 (Save $2 off the upcoming $21.99 retail price).',
   keywords: ['stink farm', 'card game', 'family game', 'bluffing game', 'farm game', 'kids game'],
+  alternates: {
+    canonical: '/',
+  },
   openGraph: {
     title: 'Stink Farm — Outbluff the Farmyard!',
     description:
       'Pre-order Stink Farm for $19.99 and save $2 over the future $21.99 retail price. Play animal cards face-down and dare others to call your bluff.',
-    url: 'https://stinkfarmgame.com',
+    url: 'https://www.stinkfarmgame.com',
     siteName: 'Stink Farm',
     type: 'website',
+    images: [
+      {
+        url: '/images/box/Stink Farm - 2.0 Box Top.png',
+        width: 1200,
+        height: 1200,
+        alt: 'Stink Farm card game box — the hilarious bluffing game for the whole family',
+      },
+    ],
   },
   twitter: {
     card: 'summary_large_image',
     title: 'Stink Farm — Outbluff the Farmyard!',
     description:
       'Pre-order Stink Farm for $19.99 (Save $2) before the $21.99 retail price rolls out.',
+    images: ['/images/box/Stink Farm - 2.0 Box Top.png'],
   },
   robots: {
     index: true,

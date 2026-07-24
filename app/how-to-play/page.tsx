@@ -8,6 +8,24 @@ export const metadata: Metadata = {
   title: 'How to Play Stink Farm — Rules & Card Guide',
   description:
     'Learn to play Stink Farm! Simple rules for bluffing like a boss. Ages 6–100, 2–6 players, 15–30 minutes.',
+  alternates: {
+    canonical: '/how-to-play',
+  },
+  openGraph: {
+    title: 'How to Play Stink Farm — Rules & Card Guide',
+    description:
+      'Learn to play Stink Farm! Simple rules for bluffing like a boss. Ages 6–100, 2–6 players, 15–30 minutes.',
+    url: 'https://www.stinkfarmgame.com/how-to-play',
+    type: 'article',
+    images: [
+      {
+        url: '/images/box/Stink Farm - 2.0 Box Top.png',
+        width: 1200,
+        height: 1200,
+        alt: 'Stink Farm card game box',
+      },
+    ],
+  },
 };
 
 export default function HowToPlayPage() {

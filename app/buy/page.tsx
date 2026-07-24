@@ -8,6 +8,44 @@ export const metadata: Metadata = {
   title: 'Buy Stink Farm — Pre-order $19.99 (Save $2 off $21.99 retail) | The Bluffing Card Game',
   description:
     'Pre-order Stink Farm for $19.99 + shipping and save $2 off the future $21.99 retail price. The bluffing card game for families, ages 6–100. 62 cards, 2–6 players, 15–30 min.',
+  alternates: {
+    canonical: '/buy',
+  },
+  openGraph: {
+    title: 'Buy Stink Farm — Pre-order $19.99 (Save $2)',
+    description:
+      'Pre-order Stink Farm for $19.99 + shipping and save $2 off the future $21.99 retail price. The bluffing card game for families, ages 6–100.',
+    url: 'https://www.stinkfarmgame.com/buy',
+    type: 'website',
+    images: [
+      {
+        url: '/images/box/Stink Farm - 2.0 Box Top.png',
+        width: 1200,
+        height: 1200,
+        alt: 'Stink Farm card game box — pre-order now',
+      },
+    ],
+  },
+};
+
+const productSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'Product',
+  name: 'Stink Farm',
+  description:
+    'The hilarious bluffing card game for the whole family. Play animal cards face-down and dare others to call your bluff.',
+  image: 'https://www.stinkfarmgame.com/images/box/Stink%20Farm%20-%202.0%20Box%20Top.png',
+  brand: {
+    '@type': 'Brand',
+    name: 'Stink Farm',
+  },
+  offers: {
+    '@type': 'Offer',
+    url: 'https://www.stinkfarmgame.com/buy',
+    priceCurrency: 'USD',
+    price: '19.99',
+    availability: 'https://schema.org/PreOrder',
+  },
 };
 
 // 11 animals (A–K) + Wild + all 8 action cards (A–Z) = 20 cards
@@ -37,6 +75,10 @@ const CARD_GALLERY = [
 export default function BuyPage() {
   return (
     <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(productSchema) }}
+      />
       {/* Product Hero */}
       <section className="bg-gradient-to-b from-cream to-white py-16 md:py-24 pb-24 md:pb-16">
         <div className="max-w-6xl mx-auto px-4">
