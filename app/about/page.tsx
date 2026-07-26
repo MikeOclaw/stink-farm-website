@@ -1,6 +1,7 @@
 import Image from 'next/image';
 import Link from 'next/link';
 import { BuyButton } from '@/components/BuyButton';
+import { BreadcrumbSchema } from '@/components/BreadcrumbSchema';
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
@@ -30,6 +31,7 @@ export const metadata: Metadata = {
 export default function AboutPage() {
   return (
     <>
+      <BreadcrumbSchema crumbs={[{ name: 'Home', path: '/' }, { name: 'Our Story', path: '/about' }]} />
       {/* Hero */}
       <section className="bg-gradient-to-b from-cream to-white py-16">
         <div className="max-w-4xl mx-auto px-4 text-center">
@@ -59,8 +61,8 @@ export default function AboutPage() {
               grandmother took it one step further: she&apos;d scoop a cow pie right out of
               the field and box it up, so her husband could tuck a little piece of the country
               into his car and enjoy that fresh farm air all week on his commute to the
-              factory in the city. That&apos;s the kind of family this
-              game comes from.
+              printing press factory in the city, where he spent his career running the presses.
+              That&apos;s the kind of family this game comes from.
             </p>
 
             <p>
@@ -106,6 +108,25 @@ export default function AboutPage() {
               kitchen table test. It&apos;s the version that made a teenager put down his phone.
               That made grandparents snort-laugh. That turned a normal Tuesday night into a
               memory.
+            </p>
+
+            <p>
+              It wasn&apos;t just playtesting around the kitchen table, either. Mike built a
+              computer simulation that played out thousands of games of Stink Farm on its own —
+              testing card ratios, bluff frequency, and how often calls actually paid off — to see
+              how the rules held up at scale, not just across a handful of family game nights. One
+              metric he watched closely: the median and maximum number of turns a game ran, to
+              make sure Stink Farm stayed in that 15–30 minute sweet spot instead of dragging on
+              or ending too fast to build any real tension.
+            </p>
+
+            <p>
+              Manufacturing had its own gauntlet. Mike made an early decision to work with a U.S.
+              printer instead of the cheaper, faster overseas route most indie games take — a
+              choice with real extra hurdles (cost, lead times, minimum runs) that took months
+              longer to sort out. It felt right given his grandfather&apos;s decades running the
+              presses at a printing factory. Made in America, printed the way his grandfather
+              would have appreciated.
             </p>
 
             <div className="bg-cream rounded-2xl p-6 border-2 border-cream-dark my-8">
