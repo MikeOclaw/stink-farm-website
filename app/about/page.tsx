@@ -122,8 +122,8 @@ export default function AboutPage() {
 
             <p>
               Manufacturing had its own gauntlet. Mike made an early decision to work with a U.S.
-              printer instead of the cheaper, faster overseas route most indie games take — a
-              choice with real extra hurdles (cost, lead times, minimum runs) that took months
+              printer instead of the cheaper more common route than many indie games take — a
+              choice with real extra hurdles (cost, safety testing, minimum runs) that took months
               longer to sort out. It felt right given his grandfather&apos;s decades running the
               presses at a printing factory. Made in America, printed the way his grandfather
               would have appreciated.
