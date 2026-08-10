@@ -24,6 +24,9 @@ export const metadata: Metadata = {
   description:
     'The hilarious bluffing card game for the whole family. Play animal cards face-down and dare others to call your bluff. Ages 7+ | 2–8 Players | 20–40 min. Pre-order for $19.99 (Save $2 off the upcoming $21.99 retail price).',
   keywords: ['stink farm', 'card game', 'family game', 'bluffing game', 'farm game', 'kids game'],
+  verification: {
+    google: 'thQZCa1naWsN7FdKWRJovYYlS4cy4f63y3sMzD2Ahfk',
+  },
   alternates: {
     canonical: '/',
   },
