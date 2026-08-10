@@ -5,7 +5,7 @@ import { BlogPostLayout } from '@/components/BlogPostLayout';
 export const metadata: Metadata = {
   title: 'Teaching Kids to Bluff: How Poker Skills Build Family Game Night Winners | Stink Farm',
   description:
-    'Poker players already know the value of a good bluff. Here\u2019s how Stink Farm turns those same reads, tells, and calling instincts into a family-friendly skill-builder for kids.',
+    'Poker players already know the value of a good bluff. Here’s how Stink Farm turns those same reads, tells, and calling instincts into a family-friendly skill-builder for kids.',
   alternates: { canonical: '/blog/teaching-kids-to-bluff-poker-skills' },
   openGraph: {
     title: 'Teaching Kids to Bluff: How Poker Skills Build Family Game Night Winners',
@@ -40,7 +40,7 @@ export default function Post() {
       <ul className="list-disc pl-6 space-y-2">
         <li>
           <strong>Forced bluffs.</strong> Sometimes you don&apos;t have the card you need and have
-          to bluff or lose your turn. Learning to bluff confidently under pressure — instead of
+          to bluff. Learning to bluff confidently under pressure — instead of
           freezing or over-committing — is a skill that transfers directly to poker.
         </li>
         <li>

@@ -39,7 +39,7 @@ export default function Post() {
         best stories the next day. A good bluffing game rewards reading people, not just reading
         cards — which means grandma, the teenager glued to their phone, and the 6-year-old are all
         on genuinely even footing. <strong>Stink Farm</strong> is built specifically for this
-        slot: 15\u201330 minutes, 2\u20136 players, ages 6\u2013100, and just enough action-card chaos
+        slot: 15–30 minutes, 2–6 players, ages 6–100, and just enough action-card chaos
         (Barn Burner, Stink Sniffer) to keep even repeat games feeling fresh.
       </p>
       <p>

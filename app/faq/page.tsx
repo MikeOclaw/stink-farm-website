@@ -6,7 +6,7 @@ import type { Metadata } from 'next';
 export const metadata: Metadata = {
   title: 'FAQ — Stink Farm, the Bluffing Card Game',
   description:
-    'What is a bluffing game? How is Stink Farm different from Liar\u2019s Dice or Exploding Kittens? Answers to the most common questions about Stink Farm.',
+    'What is a bluffing game? How is Stink Farm different from Liar’s Dice or Exploding Kittens? Answers to the most common questions about Stink Farm.',
   alternates: {
     canonical: '/faq',
   },
@@ -30,39 +30,39 @@ export const metadata: Metadata = {
 const faqs = [
   {
     q: 'What is a bluffing game?',
-    a: 'A bluffing game is a card or dice game where players deceive each other about what they\u2019re actually holding or doing, and other players decide whether to call the bluff. Classic examples include Poker, Liar\u2019s Dice, Coup, and BS. Stink Farm takes that same core mechanic \u2014 play cards face-down, declare what you played, dare someone to call you out \u2014 and wraps it in a farmyard theme built for the whole family, not just card sharks.',
+    a: 'A bluffing game is a card or dice game where players deceive each other about what they’re actually holding or doing, and other players decide whether to call the bluff. Classic examples include Poker, Liar’s Dice, Coup, and BS. Stink Farm takes that same core mechanic — play cards face-down, declare what you played, dare someone to call you out — and wraps it in a farmyard theme built for the whole family, not just card sharks.',
   },
   {
-    q: 'How is Stink Farm different from Liar\u2019s Dice or Exploding Kittens?',
-    a: 'Liar\u2019s Dice is a pure bluffing game with dice and no theme or player-vs-player card interaction beyond calling bluffs. Exploding Kittens is a push-your-luck card game with almost no bluffing at all. Stink Farm sits in between: it keeps the classic "play face-down and dare someone to call you" bluffing mechanic from games like BS, but adds action cards (Barn Burner, Stink Sniffer, Bale Blocker, and more) that let you attack, defend, and swing momentum \u2014 something neither Liar\u2019s Dice nor Exploding Kittens does.',
+    q: 'How is Stink Farm different from Liar’s Dice or Exploding Kittens?',
+    a: 'Liar’s Dice is a pure bluffing game with dice and no theme or player-vs-player card interaction beyond calling bluffs. Exploding Kittens is a push-your-luck card game with almost no bluffing at all. Stink Farm sits in between: it keeps the classic "play face-down and dare someone to call you" bluffing mechanic from games like BS, but adds action cards (Barn Burner, Stink Sniffer, Bale Blocker, and more) that let you attack, defend, and swing momentum.',
   },
   {
     q: 'What ages is Stink Farm suitable for?',
-    a: 'Stink Farm is designed for ages 6\u2013100. Kids as young as 6 pick up the rules in about 5 minutes, and adults enjoy the strategy and bluffing psychology just as much \u2014 in our experience, kids often out-bluff the grown-ups.',
+    a: 'Stink Farm is designed for ages 6–100. Kids as young as 6 pick up the rules in about 5 minutes, and adults enjoy the strategy and bluffing psychology just as much — in our experience, kids often out-bluff the grown-ups.',
   },
   {
     q: 'How many players can play, and how long does a game take?',
-    a: 'Stink Farm plays 2\u20136 players, with games typically running 15\u201330 minutes. A 2-player game feels like two hogs scrapping over the same slop bucket; a full 6-player game is pure farmyard pandemonium. Every player count plays differently.',
+    a: 'Stink Farm plays 2–6 players, with games typically running 15–30 minutes. A 2-player game feels like two hogs scrapping over the same slop bucket; a full 6-player game is pure farmyard pandemonium. Every player count plays differently.',
   },
   {
     q: 'Is Stink Farm educational?',
     a: 'Yes, informally. Bluffing games build real skills: reading facial expressions and body language, managing your own "tells," probability and risk assessment (is this bluff worth calling?), and quick decision-making under social pressure. Poker players in particular use Stink Farm as a fun, low-stakes way to introduce kids to bluffing and calling instincts before they ever sit at a real table.',
   },
   {
-    q: 'What\u2019s included in the box?',
-    a: 'The Stink Farm deck includes 62 cards: 11 different farm animals (played face-down as your bluff) plus 8 unique action cards that let you attack, defend, or flip the tide of the round \u2014 Barn Burner, Stink Sniffer, Bale Blocker, Farmer Favor, and more.',
+    q: 'What’s included in the box?',
+    a: 'The Stink Farm deck includes 62 cards: 11 different farm animals (played face-down as your bluff) plus 8 unique action cards that let you attack, defend, or flip the tide of the round — Barn Burner, Stink Sniffer, Bale Blocker, Farmer Favor, and more.',
   },
   {
     q: 'Where is Stink Farm made?',
-    a: 'Stink Farm cards are printed by a US printing company. That decision took more time and cost more than sourcing overseas, but it mattered to us \u2014 read more about why on our Story page.',
+    a: 'Stink Farm cards are printed by a US printing company. That decision took more time and cost more than sourcing overseas, but it mattered to us — read more about why on our Story page.',
   },
   {
     q: 'How long does shipping take, and do you ship internationally?',
-    a: 'We ship via USPS within the United States only (international shipping is coming soon). Expect 5\u201310 business days after your order ships; pre-orders ship as soon as production is complete.',
+    a: 'We ship via USPS within the United States only (international shipping is coming soon). Expect 5–10 business days after your order ships; pre-orders ship as soon as production is complete.',
   },
   {
-    q: 'Can I return Stink Farm if I\u2019m not happy with it?',
-    a: 'Yes. If you\u2019re not happy with your order, email hello@stinkfarmgame.com and we\u2019ll make it right.',
+    q: 'Can I return Stink Farm if I’m not happy with it?',
+    a: 'Yes. If you’re not happy with your order, email hello@stinkfarmgame.com and we’ll make it right.',
   },
 ];
 
@@ -125,7 +125,7 @@ export default function FAQPage() {
         <div className="max-w-2xl mx-auto px-4 text-center">
           <h2 className="font-headline text-4xl text-white mb-4">Still Have Questions?</h2>
           <p className="font-body text-red-100 text-lg mb-8">
-            Email us at hello@stinkfarmgame.com, or just go ahead and pre-order \u2014 you\u2019ll figure the rest out in five minutes flat.
+            Email us at hello@stinkfarmgame.com, or just go ahead and pre-order — you&rsquo;ll figure the rest out in five minutes flat.
           </p>
           <BuyButton
             label="Pre-Order Stink Farm — $19.99 (Save $2)"
