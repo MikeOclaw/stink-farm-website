@@ -2,6 +2,7 @@ import Image from 'next/image';
 import Link from 'next/link';
 import { BuyButton } from '@/components/BuyButton';
 import { StatBadge } from '@/components/StatBadge';
+import { BreadcrumbSchema } from '@/components/BreadcrumbSchema';
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
@@ -31,6 +32,7 @@ export const metadata: Metadata = {
 export default function HowToPlayPage() {
   return (
     <>
+      <BreadcrumbSchema crumbs={[{ name: 'Home', path: '/' }, { name: 'How to Play', path: '/how-to-play' }]} />
       {/* Hero */}
       <section className="bg-gradient-to-b from-cream to-white py-16">
         <div className="max-w-4xl mx-auto px-4 text-center">

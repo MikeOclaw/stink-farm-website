@@ -2,6 +2,7 @@ import Image from 'next/image';
 import { BuyButton } from '@/components/BuyButton';
 import { StatBadge } from '@/components/StatBadge';
 import { ProductGallery } from '@/components/ProductGallery';
+import { BreadcrumbSchema } from '@/components/BreadcrumbSchema';
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
@@ -75,6 +76,7 @@ const CARD_GALLERY = [
 export default function BuyPage() {
   return (
     <>
+      <BreadcrumbSchema crumbs={[{ name: 'Home', path: '/' }, { name: 'Buy', path: '/buy' }]} />
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(productSchema) }}
