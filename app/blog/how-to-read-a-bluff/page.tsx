@@ -5,12 +5,12 @@ import { BlogPostLayout } from '@/components/BlogPostLayout';
 export const metadata: Metadata = {
   title: 'How to Read a Bluff: Tips for Winning at Stink Farm | Stink Farm',
   description:
-    'Five practical tells to watch for at your own kitchen table, and how to keep your own poker face when it\u2019s your turn to lie.',
+    'Five practical tells to watch for at your own kitchen table, and how to keep your own poker face when it’s your turn to lie.',
   alternates: { canonical: '/blog/how-to-read-a-bluff' },
   openGraph: {
     title: 'How to Read a Bluff: Tips for Winning at Stink Farm',
     description:
-      'Five practical tells to watch for, and how to keep your own poker face when it\u2019s your turn to lie.',
+      'Five practical tells to watch for, and how to keep your own poker face when it’s your turn to lie.',
     url: 'https://www.stinkfarmgame.com/blog/how-to-read-a-bluff',
     type: 'article',
   },

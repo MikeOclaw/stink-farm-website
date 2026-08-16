@@ -6,7 +6,7 @@ import { posts } from '@/lib/blog-posts';
 export const metadata: Metadata = {
   title: 'Blog — Stink Farm',
   description:
-    'Bluffing game strategy, family game night picks, and the story behind Stink Farm — the farmyard bluffing card game for ages 6\u2013100.',
+    'Bluffing game strategy, family game night picks, and the story behind Stink Farm — the farmyard bluffing card game for ages 6–100.',
   alternates: {
     canonical: '/blog',
   },

@@ -46,6 +46,38 @@ const productSchema = {
     priceCurrency: 'USD',
     price: '19.99',
     availability: 'https://schema.org/PreOrder',
+    shippingDetails: [
+      {
+        '@type': 'OfferShippingDetails',
+        shippingRate: { '@type': 'MonetaryAmount', value: '4.99', currency: 'USD' },
+        shippingDestination: { '@type': 'DefinedRegion', addressCountry: 'US' },
+        deliveryTime: {
+          '@type': 'ShippingDeliveryTime',
+          transitTime: { '@type': 'QuantitativeValue', minValue: 5, maxValue: 10, unitCode: 'd' },
+        },
+      },
+      {
+        '@type': 'OfferShippingDetails',
+        shippingRate: { '@type': 'MonetaryAmount', value: '8.99', currency: 'USD' },
+        shippingDestination: { '@type': 'DefinedRegion', addressCountry: 'US' },
+        deliveryTime: {
+          '@type': 'ShippingDeliveryTime',
+          transitTime: { '@type': 'QuantitativeValue', minValue: 2, maxValue: 3, unitCode: 'd' },
+        },
+      },
+    ],
+    hasMerchantReturnPolicy: {
+      '@type': 'MerchantReturnPolicy',
+      applicableCountry: 'US',
+      returnPolicyCategory: 'https://schema.org/MerchantReturnFiniteReturnWindow',
+      merchantReturnDays: 60,
+      returnMethod: 'https://schema.org/ReturnByMail',
+      returnFees: 'https://schema.org/ReturnFeesCustomerResponsibility',
+      itemCondition: 'https://schema.org/NewCondition',
+      customerRemorseReturnFees: 'https://schema.org/ReturnFeesCustomerResponsibility',
+      itemDefectReturnFees: 'https://schema.org/FreeReturn',
+      refundType: 'https://schema.org/FullRefund',
+    },
   },
 };
 
@@ -117,7 +149,7 @@ export default function BuyPage() {
                     Pre-order price — Save $2!
                   </span>
                 </div>
-                <span className="font-body text-gray-500">+ shipping</span>
+                <span className="font-body text-gray-500">+ shipping from $4.99</span>
               </div>
 
               {/* Description */}
@@ -159,9 +191,10 @@ export default function BuyPage() {
               {/* Shipping info */}
               <div className="mt-4 bg-hay-gold bg-opacity-10 rounded-xl p-4 border border-hay-gold border-opacity-30">
                 <p className="font-body text-sm text-gray-600">
-                  <strong className="text-near-black">Shipping:</strong> USPS first-class mail.
-                  Delivery in 5–10 business days after order. Pre-orders ship as soon as stock
-                  is ready. You&apos;ll get an email confirmation.
+                  <strong className="text-near-black">Pre-orders close September 30, 2026.</strong>{' '}
+                  Estimated shipment is late October through early November 2026. Choose USPS
+                  First Class ($4.99, 5–10 business days) or USPS Priority Mail ($8.99, 2–3
+                  business days) at checkout. Transit times begin after shipment.
                 </p>
                 <p className="font-body text-sm text-gray-600 mt-2">
                   <span className="inline-flex items-center gap-1.5">
@@ -251,7 +284,7 @@ export default function BuyPage() {
             {[
               {
                 q: 'How long does shipping take?',
-                a: 'We ship via USPS. Expect 5–10 business days after your order ships. Pre-orders will ship as soon as production is complete.',
+                a: 'Pre-orders close September 30, 2026, with estimated shipment in late October through early November 2026. At checkout, choose USPS First Class ($4.99, 5–10 business days) or USPS Priority Mail ($8.99, 2–3 business days). Transit times begin after shipment.',
               },
               {
                 q: 'Do you ship internationally?',
@@ -269,7 +302,7 @@ export default function BuyPage() {
               },
               {
                 q: 'Can I return it?',
-                a: 'If you\'re not happy with your order, contact us at hello@stinkfarmgame.com and we\'ll make it right.',
+                a: 'Return an unused game in its original packaging within 60 days of delivery for a refund of the product price; return shipping is the customer\'s responsibility. If your order arrives damaged, defective, or incorrect, contact hello@stinkfarmgame.com within 60 days for a replacement or full refund. Pre-orders may be cancelled for a full refund before shipment.',
               },
             ].map((faq, i) => (
               <div key={i} className="bg-cream rounded-xl p-6 border border-cream-dark">

@@ -6,7 +6,7 @@ export const metadata: Metadata = {
 };
 
 export default function TermsPage() {
-  const lastUpdated = 'May 2026';
+  const lastUpdated = 'August 2026';
 
   return (
     <section className="bg-cream min-h-screen py-16">
@@ -56,9 +56,12 @@ export default function TermsPage() {
               4. Shipping & Delivery
             </h2>
             <p>
-              We ship within the United States via USPS. Estimated delivery is 5–10 business
-              days after your order ships. Pre-orders ship once production is complete.
-              We are not responsible for delays caused by USPS or events outside our control.
+              We ship within the United States via USPS. Pre-orders close September 30, 2026,
+              with estimated shipment in late October through early November 2026. At checkout,
+              you may choose USPS First Class ($4.99, estimated transit time of 5–10 business
+              days) or USPS Priority Mail ($8.99, estimated transit time of 2–3 business days).
+              Transit times begin after shipment. We are not responsible for delays caused by
+              USPS or events outside our control.
             </p>
           </section>
 
@@ -67,12 +70,15 @@ export default function TermsPage() {
               5. Returns & Refunds
             </h2>
             <p>
-              If your order arrives damaged or incorrect, contact us within 30 days at{' '}
+              You may return an unused Stink Farm game in its original packaging within 60 days
+              of delivery for a refund of the product price. Return shipping is the customer&apos;s
+              responsibility. If your order arrives damaged, defective, or incorrect, contact us
+              within 60 days at{' '}
               <a href="mailto:hello@stinkfarmgame.com" className="text-barn-red underline">
                 hello@stinkfarmgame.com
               </a>{' '}
-              and we will make it right with a replacement or refund. We want you to be
-              happy with your purchase.
+              for a replacement or full refund. Pre-orders may be cancelled for a full refund at
+              any time before shipment.
             </p>
           </section>
 
