@@ -6,7 +6,7 @@ export const metadata: Metadata = {
 };
 
 export default function TermsPage() {
-  const lastUpdated = 'August 2026';
+  const lastUpdated = 'September 2026';
 
   return (
     <section className="bg-cream min-h-screen py-16">
@@ -21,7 +21,8 @@ export default function TermsPage() {
             <h2 className="font-headline text-2xl text-near-black mb-3">1. Acceptance</h2>
             <p>
               By accessing or purchasing from stinkfarmgame.com, you agree to these Terms of
-              Service. If you do not agree, please do not use this site.
+              Service. Stink Farm is a brand of More Innovations LLC. If you do not agree,
+              please do not use this site.
             </p>
           </section>
 
