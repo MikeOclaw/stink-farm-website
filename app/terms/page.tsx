@@ -21,8 +21,8 @@ export default function TermsPage() {
             <h2 className="font-headline text-2xl text-near-black mb-3">1. Acceptance</h2>
             <p>
               By accessing or purchasing from stinkfarmgame.com, you agree to these Terms of
-              Service. Stink Farm is a brand of More Innovations LLC. If you do not agree,
-              please do not use this site.
+              Service. If you do not agree, please do not use this site. Stink Farm is a brand
+              of More Innovations LLC.
             </p>
           </section>
 
