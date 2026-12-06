@@ -6,7 +6,7 @@ export const metadata: Metadata = {
 };
 
 export default function PrivacyPage() {
-  const lastUpdated = 'May 2026';
+  const lastUpdated = 'December 2026';
 
   return (
     <section className="bg-cream min-h-screen py-16">
@@ -48,6 +48,14 @@ export default function PrivacyPage() {
               collects aggregated, anonymized data about page views and conversions. No
               personal data or IP addresses are stored. No cookie consent banner is needed.
             </p>
+            <h3 className="font-semibold mt-4 mb-2">Email Updates</h3>
+            <p>
+              If you submit an email signup form, we use your email address to send Stink Farm
+              updates, game-night tips, and occasional offers. We use Brevo to store subscriber
+              addresses and manage marketing emails. Signing up is separate from placing an order;
+              purchasing does not automatically subscribe you. You can unsubscribe from marketing
+              emails at any time using the link in an email or by contacting us.
+            </p>
           </section>
 
           <section>
@@ -57,12 +65,14 @@ export default function PrivacyPage() {
             <ul className="list-disc list-inside space-y-2 text-gray-700">
               <li>To fulfill and ship your order</li>
               <li>To send order confirmation and shipping updates</li>
+              <li>To send marketing emails to people who sign up for them</li>
               <li>To improve our website (via anonymized analytics)</li>
               <li>To comply with legal obligations</li>
             </ul>
             <p className="mt-4">
-              We do <strong>not</strong> sell, rent, or share your personal information with
-              third parties for marketing purposes.
+              We do <strong>not</strong> sell or rent your personal information. We share
+              subscriber email addresses with Brevo to manage the marketing emails you request;
+              we do not add customers to that list solely because they made a purchase.
             </p>
           </section>
 
@@ -72,6 +82,11 @@ export default function PrivacyPage() {
               Order data is retained in Stripe&apos;s systems for as long as required for
               business and legal purposes. You may request deletion of your personal data by
               emailing us at hello@stinkfarmgame.com.
+            </p>
+            <p className="mt-4">
+              Subscriber email addresses are kept in Brevo until you unsubscribe or request
+              deletion. You can unsubscribe using the link in a marketing email or contact us
+              at hello@stinkfarmgame.com.
             </p>
           </section>
 
@@ -88,6 +103,13 @@ export default function PrivacyPage() {
               6. Third-Party Services
             </h2>
             <ul className="list-disc list-inside space-y-2 text-gray-700">
+              <li>
+                <strong>Brevo</strong> — stores email signup addresses and manages marketing
+                emails. See{' '}
+                <a href="https://www.brevo.com/legal/privacypolicy/" target="_blank" rel="noopener noreferrer" className="text-barn-red underline">
+                  Brevo&apos;s Privacy Policy
+                </a>.
+              </li>
               <li>
                 <strong>Stripe</strong> — payment processing. See{' '}
                 <a

@@ -1,6 +1,7 @@
 import Link from 'next/link';
 import type { Metadata } from 'next';
 import { BreadcrumbSchema } from '@/components/BreadcrumbSchema';
+import { EmailSignup } from '@/components/EmailSignup';
 import { posts } from '@/lib/blog-posts';
 
 export const metadata: Metadata = {
@@ -46,6 +47,11 @@ export default function BlogIndexPage() {
               <p className="font-body text-gray-600 leading-relaxed">{post.excerpt}</p>
             </Link>
           ))}
+        </div>
+      </section>
+      <section className="bg-cream py-12" aria-label="Stink Farm email updates">
+        <div className="max-w-2xl mx-auto px-4">
+          <EmailSignup variant="light" />
         </div>
       </section>
     </>

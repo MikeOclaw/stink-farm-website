@@ -1,6 +1,7 @@
 import Link from 'next/link';
 import { BuyButton } from '@/components/BuyButton';
 import { BreadcrumbSchema } from '@/components/BreadcrumbSchema';
+import { EmailSignup } from '@/components/EmailSignup';
 
 export function BlogPostLayout({
   title,
@@ -35,6 +36,12 @@ export function BlogPostLayout({
         <article className="max-w-3xl mx-auto px-4 font-body text-near-black space-y-6 text-lg leading-relaxed">
           {children}
         </article>
+      </section>
+
+      <section className="bg-cream py-12" aria-label="Stink Farm email updates">
+        <div className="max-w-2xl mx-auto px-4">
+          <EmailSignup variant="light" />
+        </div>
       </section>
 
       <section className="bg-barn-red py-16">

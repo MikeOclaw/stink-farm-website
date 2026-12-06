@@ -2,6 +2,7 @@
 
 import { useState } from 'react';
 import Image from 'next/image';
+import Link from 'next/link';
 
 interface EmailSignupProps {
   className?: string;
@@ -47,10 +48,10 @@ export function EmailSignup({ className = '', variant = 'light' }: EmailSignupPr
           <Image src="/images/animals/Windmill.png" alt="" fill className="object-contain" sizes="64px" />
         </div>
         <p className={`font-headline text-xl ${isDark ? 'text-white' : 'text-barn-red'}`}>
-          You&apos;re in the Farmyard!
+          You&apos;re on the list!
         </p>
         <p className={`font-body text-sm mt-1 ${isDark ? 'text-white/80' : 'text-gray-600'}`}>
-          Check your inbox for a welcome from us.
+          Thanks for joining the Farmyard. You can unsubscribe from marketing emails anytime.
         </p>
       </div>
     );
@@ -70,11 +71,12 @@ export function EmailSignup({ className = '', variant = 'light' }: EmailSignupPr
       </h2>
       {/* Subtitle line */}
       <p className={`font-body text-lg text-center mb-6 ${isDark ? 'text-white/80' : 'text-gray-600'}`}>
-        Stay in the loop on deals, updates, and all things Stink Farm
+        Get Stink Farm updates, game-night tips, and occasional offers by email.
       </p>
       <form onSubmit={handleSubmit} className="flex flex-col sm:flex-row gap-2 max-w-md mx-auto">
         <input
           type="email"
+          aria-label="Email address for Stink Farm updates"
           value={email}
           onChange={(e) => setEmail(e.target.value)}
           placeholder="your@email.com"
@@ -96,7 +98,8 @@ export function EmailSignup({ className = '', variant = 'light' }: EmailSignupPr
         </p>
       )}
       <p className={`font-body text-xs text-center mt-2 ${isDark ? 'text-white/60' : 'text-gray-400'}`}>
-        No spam. Unsubscribe anytime.
+        By joining, you agree to receive Stink Farm marketing emails. Unsubscribe anytime.{' '}
+        <Link href="/privacy" className="underline hover:text-barn-red">Privacy Policy</Link>.
       </p>
     </div>
   );

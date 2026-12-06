@@ -141,7 +141,7 @@ export default function BuyPage() {
                     Pre-order price — Save $2!
                   </span>
                 </div>
-                <span className="font-body text-gray-500">+ shipping calculated at checkout</span>
+                <span className="font-body text-gray-500">+ shipping</span>
               </div>
 
               {/* Description */}
