@@ -43,6 +43,17 @@ export async function POST(request: Request) {
 
   const appUrl = process.env.NEXT_PUBLIC_APP_URL ?? 'https://stinkfarmgame.com';
 
+  // Stop accepting new pre-orders after the advertised cutoff (Central time).
+  const chicagoDate = new Intl.DateTimeFormat('en-CA', {
+    timeZone: 'America/Chicago', year: 'numeric', month: '2-digit', day: '2-digit',
+  }).format(new Date());
+  if (chicagoDate > '2026-12-31') {
+    return NextResponse.json(
+      { error: 'This pre-order window has closed. Please check back for availability.' },
+      { status: 410 }
+    );
+  }
+
   try {
     const stripe = getStripe();
     const session = await stripe.checkout.sessions.create({
@@ -73,6 +84,14 @@ export async function POST(request: Request) {
       },
       shipping_address_collection: {
         allowed_countries: ['US'],
+      },
+      custom_text: {
+        submit: {
+          message: 'Pre-order: ships within 6 weeks of your order, or sooner if available. Carrier transit begins after shipment. Cancel for a full refund before shipment at hello@stinkfarmgame.com.',
+        },
+        after_submit: {
+          message: 'Thanks for pre-ordering! We will ship within 6 weeks of your order, or sooner if available. Contact hello@stinkfarmgame.com to cancel for a full refund before shipment.',
+        },
       },
       shipping_options: [
         {

@@ -49,7 +49,10 @@ export default function HomePage() {
                 />
 
               </div>
-
+              <p className="font-body text-sm text-near-black mt-3">
+                Pre-orders close December 31, 2026. Ships within 6 weeks of your order, or sooner if available.
+                Not an immediate shipment; cancel for a full refund before shipment.
+              </p>
 
             </div>
 
@@ -76,7 +79,7 @@ export default function HomePage() {
                     Big Bluffs, Bigger Laughs
                   </div>
                   <div className="bg-blue-500 text-white font-headline text-xs px-3 py-1 rounded-full shadow border-2 border-white" style={{ transform: 'rotate(-6deg)' }}>
-                    New in 2026
+                    The Bluffing Card Game
                   </div>
                 </div>
               </div>

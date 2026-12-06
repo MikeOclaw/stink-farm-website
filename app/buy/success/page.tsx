@@ -21,7 +21,7 @@ export default function SuccessPage() {
           </h1>
           <p className="font-body text-lg text-white/90 leading-relaxed">
             You&apos;re officially part of the farmyard family.<br />
-            Your Stink Farm game is on its way!
+            Your Stink Farm pre-order is in! We&apos;ll ship it within 6 weeks of your order, or sooner if available.
           </p>
         </div>
 
@@ -38,13 +38,13 @@ export default function SuccessPage() {
             <li className="flex items-start gap-4">
               <span className="text-2xl mt-0.5">📦</span>
               <span>
-                <strong className="text-near-black">We pack your order:</strong> Every game is packed with care — and just the right amount of stink.
+                <strong className="text-near-black">We prepare your game:</strong> This is a pre-order, so it does not ship immediately. We&apos;ll ship within 6 weeks of your order, or sooner if available. You may cancel for a full refund before shipment.
               </span>
             </li>
             <li className="flex items-start gap-4">
               <span className="text-2xl mt-0.5">🚚</span>
               <span>
-                <strong className="text-near-black">Ships via USPS:</strong> 5–10 business days delivery. We&apos;ll send a tracking number when your order ships.
+                <strong className="text-near-black">Ships via USPS:</strong> Your selected shipping service&apos;s transit time begins after shipment. We&apos;ll send a tracking number when your order ships.
               </span>
             </li>
             <li className="flex items-start gap-4">

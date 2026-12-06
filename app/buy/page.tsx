@@ -123,7 +123,7 @@ export default function BuyPage() {
             {/* Product Details */}
             <div className="md:sticky md:top-24">
               <div className="inline-block bg-grass-green text-white font-headline text-sm px-4 py-1 rounded-full mb-4">
-                Pre-Order Now — Ships Soon!
+                Pre-Order Now — Ships Within 6 Weeks
               </div>
               <h1 className="font-headline text-4xl md:text-5xl text-near-black mb-2">
                 Stink Farm
@@ -191,8 +191,10 @@ export default function BuyPage() {
               {/* Shipping info */}
               <div className="mt-4 bg-hay-gold bg-opacity-10 rounded-xl p-4 border border-hay-gold border-opacity-30">
                 <p className="font-body text-sm text-gray-600">
-                  <strong className="text-near-black">Pre-orders close September 30, 2026.</strong>{' '}
-                  Estimated shipment is late October through early November 2026. Choose USPS
+                  <strong className="text-near-black">Pre-orders close December 31, 2026.</strong>{' '}
+                  Your game ships within 6 weeks of your order, or sooner if available. This is a
+                  pre-order; it will not ship immediately. You can cancel for a full refund before shipment.
+                  Choose USPS
                   First Class ($4.99, 5–10 business days) or USPS Priority Mail ($8.99, 2–3
                   business days) at checkout. Transit times begin after shipment.
                 </p>
@@ -284,7 +286,7 @@ export default function BuyPage() {
             {[
               {
                 q: 'How long does shipping take?',
-                a: 'Pre-orders close September 30, 2026, with estimated shipment in late October through early November 2026. At checkout, choose USPS First Class ($4.99, 5–10 business days) or USPS Priority Mail ($8.99, 2–3 business days). Transit times begin after shipment.',
+                a: 'Pre-orders close December 31, 2026. Your game ships within 6 weeks of your order, or sooner if available. This is a pre-order, not an immediate shipment. At checkout, choose USPS First Class ($4.99, 5–10 business days) or USPS Priority Mail ($8.99, 2–3 business days). Transit times begin after shipment. You can cancel for a full refund before shipment.',
               },
               {
                 q: 'Do you ship internationally?',

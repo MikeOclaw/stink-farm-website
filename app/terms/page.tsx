@@ -6,7 +6,7 @@ export const metadata: Metadata = {
 };
 
 export default function TermsPage() {
-  const lastUpdated = 'September 2026';
+  const lastUpdated = 'December 2026';
 
   return (
     <section className="bg-cream min-h-screen py-16">
@@ -57,8 +57,10 @@ export default function TermsPage() {
               4. Shipping & Delivery
             </h2>
             <p>
-              We ship within the United States via USPS. Pre-orders close September 30, 2026,
-              with estimated shipment in late October through early November 2026. At checkout,
+              We ship within the United States via USPS. Pre-orders close December 31, 2026.
+              Your game ships within 6 weeks of your order, or sooner if available. Pre-orders
+              do not ship immediately. If we cannot ship within that time, we will notify you
+              and offer the option to cancel for a full refund. At checkout,
               you may choose USPS First Class ($4.99, estimated transit time of 5–10 business
               days) or USPS Priority Mail ($8.99, estimated transit time of 2–3 business days).
               Transit times begin after shipment. We are not responsible for delays caused by

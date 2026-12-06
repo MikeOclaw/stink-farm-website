@@ -109,6 +109,10 @@ export function BuyButton({
           </span>
         )}
       </button>
+      <p className={`font-body text-xs text-center max-w-sm text-gray-600 ${source === 'buy-page-sticky' ? 'sr-only' : ''}`}>
+        Pre-order: ships within 6 weeks of your order, or sooner if available.
+        Not an immediate shipment. Cancel for a full refund before shipment.
+      </p>
       {error && (
         <p className="text-barn-red font-body text-sm font-semibold" role="alert">
           {error}
