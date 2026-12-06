@@ -58,7 +58,7 @@ const faqs = [
   },
   {
     q: 'How long does shipping take, and do you ship internationally?',
-    a: 'We ship within the United States only. Pre-orders close December 31, 2026. Your game ships within 6 weeks of your order, or sooner if available; this is not an immediate shipment. At checkout, choose USPS First Class ($4.99, 5–10 business days) or USPS Priority Mail ($8.99, 2–3 business days). Transit times begin after shipment. You can cancel your pre-order for a full refund before shipment.',
+    a: 'We ship within the United States only. This is a pre-order: your game ships within 6 weeks of your order, or sooner if available, not immediately. Shipping options and costs are shown at checkout. Carrier transit begins after shipment. You can cancel your pre-order for a full refund before shipment.',
   },
   {
     q: 'Can I return Stink Farm if I’m not happy with it?',

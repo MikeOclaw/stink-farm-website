@@ -43,17 +43,6 @@ export async function POST(request: Request) {
 
   const appUrl = process.env.NEXT_PUBLIC_APP_URL ?? 'https://stinkfarmgame.com';
 
-  // Stop accepting new pre-orders after the advertised cutoff (Central time).
-  const chicagoDate = new Intl.DateTimeFormat('en-CA', {
-    timeZone: 'America/Chicago', year: 'numeric', month: '2-digit', day: '2-digit',
-  }).format(new Date());
-  if (chicagoDate > '2026-12-31') {
-    return NextResponse.json(
-      { error: 'This pre-order window has closed. Please check back for availability.' },
-      { status: 410 }
-    );
-  }
-
   try {
     const stripe = getStripe();
     const session = await stripe.checkout.sessions.create({
@@ -102,10 +91,6 @@ export async function POST(request: Request) {
               currency: 'usd',
             },
             display_name: 'USPS First Class',
-            delivery_estimate: {
-              minimum: { unit: 'business_day', value: 5 },
-              maximum: { unit: 'business_day', value: 10 },
-            },
           },
         },
         {
@@ -116,10 +101,6 @@ export async function POST(request: Request) {
               currency: 'usd',
             },
             display_name: 'USPS Priority Mail',
-            delivery_estimate: {
-              minimum: { unit: 'business_day', value: 2 },
-              maximum: { unit: 'business_day', value: 3 },
-            },
           },
         },
       ],

@@ -50,7 +50,7 @@ export default function HomePage() {
 
               </div>
               <p className="font-body text-sm text-near-black mt-3">
-                Pre-orders close December 31, 2026. Ships within 6 weeks of your order, or sooner if available.
+                Pre-order: ships within 6 weeks of your order, or sooner if available.
                 Not an immediate shipment; cancel for a full refund before shipment.
               </p>
 

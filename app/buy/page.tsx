@@ -51,19 +51,11 @@ const productSchema = {
         '@type': 'OfferShippingDetails',
         shippingRate: { '@type': 'MonetaryAmount', value: '4.99', currency: 'USD' },
         shippingDestination: { '@type': 'DefinedRegion', addressCountry: 'US' },
-        deliveryTime: {
-          '@type': 'ShippingDeliveryTime',
-          transitTime: { '@type': 'QuantitativeValue', minValue: 5, maxValue: 10, unitCode: 'd' },
-        },
       },
       {
         '@type': 'OfferShippingDetails',
         shippingRate: { '@type': 'MonetaryAmount', value: '8.99', currency: 'USD' },
         shippingDestination: { '@type': 'DefinedRegion', addressCountry: 'US' },
-        deliveryTime: {
-          '@type': 'ShippingDeliveryTime',
-          transitTime: { '@type': 'QuantitativeValue', minValue: 2, maxValue: 3, unitCode: 'd' },
-        },
       },
     ],
     hasMerchantReturnPolicy: {
@@ -149,7 +141,7 @@ export default function BuyPage() {
                     Pre-order price — Save $2!
                   </span>
                 </div>
-                <span className="font-body text-gray-500">+ shipping from $4.99</span>
+                <span className="font-body text-gray-500">+ shipping calculated at checkout</span>
               </div>
 
               {/* Description */}
@@ -191,12 +183,10 @@ export default function BuyPage() {
               {/* Shipping info */}
               <div className="mt-4 bg-hay-gold bg-opacity-10 rounded-xl p-4 border border-hay-gold border-opacity-30">
                 <p className="font-body text-sm text-gray-600">
-                  <strong className="text-near-black">Pre-orders close December 31, 2026.</strong>{' '}
-                  Your game ships within 6 weeks of your order, or sooner if available. This is a
-                  pre-order; it will not ship immediately. You can cancel for a full refund before shipment.
-                  Choose USPS
-                  First Class ($4.99, 5–10 business days) or USPS Priority Mail ($8.99, 2–3
-                  business days) at checkout. Transit times begin after shipment.
+                  <strong className="text-near-black">This is a pre-order.</strong>{' '}
+                  Your game ships within 6 weeks of your order, or sooner if available.
+                  It will not ship immediately. Shipping options and costs are shown at checkout;
+                  carrier transit begins after shipment. You can cancel for a full refund before shipment.
                 </p>
                 <p className="font-body text-sm text-gray-600 mt-2">
                   <span className="inline-flex items-center gap-1.5">
@@ -286,7 +276,7 @@ export default function BuyPage() {
             {[
               {
                 q: 'How long does shipping take?',
-                a: 'Pre-orders close December 31, 2026. Your game ships within 6 weeks of your order, or sooner if available. This is a pre-order, not an immediate shipment. At checkout, choose USPS First Class ($4.99, 5–10 business days) or USPS Priority Mail ($8.99, 2–3 business days). Transit times begin after shipment. You can cancel for a full refund before shipment.',
+                a: 'This is a pre-order. Your game ships within 6 weeks of your order, or sooner if available; it will not ship immediately. Shipping options and costs are shown at checkout. Carrier transit begins after shipment. You can cancel for a full refund before shipment.',
               },
               {
                 q: 'Do you ship internationally?',

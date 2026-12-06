@@ -57,14 +57,12 @@ export default function TermsPage() {
               4. Shipping & Delivery
             </h2>
             <p>
-              We ship within the United States via USPS. Pre-orders close December 31, 2026.
-              Your game ships within 6 weeks of your order, or sooner if available. Pre-orders
-              do not ship immediately. If we cannot ship within that time, we will notify you
-              and offer the option to cancel for a full refund. At checkout,
-              you may choose USPS First Class ($4.99, estimated transit time of 5–10 business
-              days) or USPS Priority Mail ($8.99, estimated transit time of 2–3 business days).
-              Transit times begin after shipment. We are not responsible for delays caused by
-              USPS or events outside our control.
+              We ship within the United States via USPS. Your game ships within 6 weeks of your
+              order, or sooner if available. Pre-orders do not ship immediately. If we cannot
+              ship within that time, we will notify you
+              and offer the option to cancel for a full refund. Shipping options and costs are
+              shown at checkout. Carrier transit begins after shipment. We are not responsible
+              for delays caused by USPS or events outside our control.
             </p>
           </section>
 
