@@ -8,14 +8,14 @@ import type { Metadata } from 'next';
 export const metadata: Metadata = {
   title: 'Buy Stink Farm — $17.59 introductory pre-order price (20% off) | The Bluffing Card Game',
   description:
-    'Pre-order Stink Farm for $17.59 + shipping, an introductory 20% off the planned $21.99 regular price. The bluffing card game for families, ages 6–100. 62 cards, 2–6 players, 15–30 min.',
+    'Pre-order Stink Farm for $17.59 + shipping, an introductory 20% off the future $21.99 retail price. The bluffing card game for families, ages 6–100. 62 cards, 2–6 players, 15–30 min.',
   alternates: {
     canonical: '/buy',
   },
   openGraph: {
     title: 'Buy Stink Farm — $17.59 introductory price (20% off)',
     description:
-      'Pre-order Stink Farm for $17.59 + shipping, an introductory 20% off the planned $21.99 regular price. The bluffing card game for families, ages 6–100.',
+      'Pre-order Stink Farm for $17.59 + shipping, an introductory 20% off the future $21.99 retail price. The bluffing card game for families, ages 6–100.',
     url: 'https://www.stinkfarmgame.com/buy',
     type: 'website',
     images: [
@@ -140,7 +140,7 @@ export default function BuyPage() {
                     Introductory price — 20% off
                   </span>
                 </div>
-                <p className="font-body text-sm text-gray-500">Planned regular price: $21.99</p>
+                <p className="font-body text-xs italic text-gray-500">Future retail price: $21.99</p>
                 <span className="font-body text-gray-500">+ shipping</span>
               </div>
 
@@ -206,9 +206,10 @@ export default function BuyPage() {
           <div className="flex items-baseline gap-2">
             <span className="font-headline text-barn-red text-xl">$17.59</span>
           </div>
-          <span className="text-green-600 font-body text-sm font-semibold leading-none">
-            Intro price — 20% off planned $21.99
+          <span className="text-green-600 font-body text-xs font-semibold leading-none">
+            Intro price — 20% off
           </span>
+          <span className="font-body text-xs italic text-gray-500">Future retail price: $21.99</span>
           <span className="font-body text-gray-400 text-xs">+ shipping</span>
         </div>
         <BuyButton

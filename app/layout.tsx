@@ -22,7 +22,7 @@ export const metadata: Metadata = {
   metadataBase: new URL('https://www.stinkfarmgame.com'),
   title: 'Stink Farm — Outbluff the Farmyard!',
   description:
-    'The hilarious bluffing card game for the whole family. Play animal cards face-down and dare others to call your bluff. Ages 7+ | 2–8 Players | 20–40 min. Pre-order for $17.59, an introductory 20% off the planned $21.99 regular price.',
+    'The hilarious bluffing card game for the whole family. Play animal cards face-down and dare others to call your bluff. Ages 7+ | 2–8 Players | 20–40 min. Pre-order for $17.59, an introductory 20% off the future $21.99 retail price.',
   keywords: ['stink farm', 'card game', 'family game', 'bluffing game', 'farm game', 'kids game'],
   verification: {
     google: 'thQZCa1naWsN7FdKWRJovYYlS4cy4f63y3sMzD2Ahfk',
@@ -33,7 +33,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'Stink Farm — Outbluff the Farmyard!',
     description:
-      'Pre-order Stink Farm for $17.59, an introductory 20% off the planned $21.99 regular price. Play animal cards face-down and dare others to call your bluff.',
+      'Pre-order Stink Farm for $17.59, an introductory 20% off the future $21.99 retail price. Play animal cards face-down and dare others to call your bluff.',
     url: 'https://www.stinkfarmgame.com',
     siteName: 'Stink Farm',
     type: 'website',
@@ -50,7 +50,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'Stink Farm — Outbluff the Farmyard!',
     description:
-      'Pre-order Stink Farm for $17.59, an introductory 20% off the planned $21.99 regular price.',
+      'Pre-order Stink Farm for $17.59, an introductory 20% off the future $21.99 retail price.',
     images: ['/images/box/Stink Farm - 2.0 Box Top.png'],
   },
   robots: {

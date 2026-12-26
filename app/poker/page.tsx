@@ -322,7 +322,7 @@ export default function PokerPage() {
             <span className="ml-2">+ shipping. Less than a tournament buy-in. Way more laughs.</span>
           </p>
           <p className="text-green-300 font-body text-sm font-semibold mb-8">
-            Introductory price — 20% off planned $21.99 regular price
+            Introductory price — 20% off future $21.99 retail price
           </p>
           <BuyButton
             label="Pre-Order Stink Farm — $17.59 (20% off)"

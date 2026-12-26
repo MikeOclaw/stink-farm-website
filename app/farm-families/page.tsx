@@ -265,7 +265,7 @@ export default function FarmFamiliesPage() {
             <span className="ml-2">+ shipping. Hours of farmyard fun. One seriously smelly good time.</span>
           </p>
           <p className="text-green-600 font-body text-sm font-semibold mb-8">
-            Introductory price — 20% off planned $21.99 regular price
+            Introductory price — 20% off future $21.99 retail price
           </p>
           <div className="inline-flex flex-col items-stretch gap-2">
             <BuyButton
