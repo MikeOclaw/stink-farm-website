@@ -199,7 +199,7 @@ export default function AboutPage() {
             and again. We&apos;d love for your kitchen table to be next.
           </p>
           <BuyButton
-            label="Pre-Order Stink Farm — $19.99 (Save $2)"
+            label="Pre-Order Stink Farm — $17.59 (20% off)"
             source="about-page"
             className="bg-white text-barn-red hover:bg-cream text-2xl"
           />

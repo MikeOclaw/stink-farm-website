@@ -128,7 +128,7 @@ export default function FAQPage() {
             Email us at hello@stinkfarmgame.com, or just go ahead and pre-order — you&rsquo;ll figure the rest out in five minutes flat.
           </p>
           <BuyButton
-            label="Pre-Order Stink Farm — $19.99 (Save $2)"
+            label="Pre-Order Stink Farm — $17.59 (20% off)"
             source="faq-page"
             className="bg-white text-barn-red hover:bg-cream text-2xl"
           />

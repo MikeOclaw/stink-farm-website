@@ -57,10 +57,9 @@ export function Navbar() {
           >
             <span>Order Stink Farm</span>
             <div className="flex flex-col items-end leading-none">
-              <span className="line-through text-gray-400 text-lg">$21.99</span>
-              <span className="font-body text-sm text-barn-red font-semibold">$19.99</span>
+              <span className="font-body text-sm text-barn-red font-semibold">$17.59</span>
               <span className="text-green-600 font-body text-sm font-semibold">
-                Pre-order price — Save $2!
+                Intro price — 20% off
               </span>
             </div>
           </Link>
@@ -123,10 +122,9 @@ export function Navbar() {
           >
             <span>Order Stink Farm</span>
             <div className="flex flex-col items-end leading-none">
-              <span className="line-through text-gray-400 text-lg">$21.99</span>
-              <span className="font-body text-sm text-barn-red font-semibold">$19.99</span>
+              <span className="font-body text-sm text-barn-red font-semibold">$17.59</span>
               <span className="text-green-600 font-body text-sm font-semibold">
-                Pre-order price — Save $2!
+                Intro price — 20% off
               </span>
             </div>
           </Link>

@@ -43,7 +43,7 @@ export default function HomePage() {
 
               <div className="flex flex-col sm:flex-row gap-4 items-start">
                 <BuyButton
-                  label="Pre-Order Now — $19.99 (Save $2)"
+                  label="Pre-Order Now — $17.59 (20% off)"
                   source="homepage-hero"
                   className="bg-barn-red text-white hover:bg-barn-red-dark"
                 />
@@ -349,7 +349,7 @@ export default function HomePage() {
             Grab your copy today and find out who in your family is the biggest bluffer.
           </p>
           <BuyButton
-            label="Pre-Order Now — $19.99 (Save $2)"
+            label="Pre-Order Now — $17.59 (20% off)"
             source="homepage-footer-cta"
             className="bg-barn-red text-white hover:bg-barn-red-dark text-2xl"
           />

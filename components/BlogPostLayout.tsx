@@ -51,7 +51,7 @@ export function BlogPostLayout({
             Grab a deck and find out who the real bluffer in your family is.
           </p>
           <BuyButton
-            label="Pre-Order Stink Farm — $19.99 (Save $2)"
+            label="Pre-Order Stink Farm — $17.59 (20% off)"
             source={`blog-${slug}`}
             className="bg-white text-barn-red hover:bg-cream text-2xl"
           />
